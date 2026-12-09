@@ -3,7 +3,7 @@
 ## Release
 - Date: 9 December 2026. No fixed deadline.
 - Final phase: Phase 8, documentation and release verification.
-- Live portfolio: https://portfolio-3sft.netlify.app/
+- Live portfolio: https://ahmed-atiq.netlify.app/
 - GitHub: https://github.com/sheix1ahmed123-dev/portfolio
 - Local folder: C:\Users\hp\OneDrive\Desktop\portfolio
 - Previous verified deployment checkpoint: 7f67bcd.

@@ -1,6 +1,6 @@
 # Ahmed Atiq — Developer Portfolio
 
-[View the live portfolio](https://portfolio-3sft.netlify.app/)
+[View the live portfolio](https://ahmed-atiq.netlify.app/)
 
 I am a BS Software Engineering student at International Islamic University Islamabad.
 This portfolio brings together my projects, technical skills, education and contact form.
