@@ -1,1 +1,72 @@
-﻿@import "tailwindcss";
+@import "@fontsource-variable/lora";
+@import "@fontsource-variable/source-sans-3";
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4f0e5;
+  --color-card: #faf7f0;
+  --color-ink: #1b1a16;
+  --color-muted: #555148;
+  --color-rust: #b4462d;
+  --color-rule: #e6dfcf;
+  --font-display: "Lora Variable", Georgia, serif;
+  --font-sans: "Source Sans 3 Variable", "Segoe UI", sans-serif;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-rust);
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .portfolio-container {
+    width: min(100% - 2.5rem, 68rem);
+    margin-inline: auto;
+  }
+
+  .section-heading {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .portfolio-button {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: 0.55rem 1.2rem;
+    border: 1px solid var(--color-ink);
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .portfolio-button.primary {
+    background: var(--color-ink);
+    color: var(--color-card);
+  }
+
+  .portfolio-button.secondary {
+    color: var(--color-ink);
+  }
+
+  .portfolio-button:hover {
+    border-color: var(--color-rust);
+    background: var(--color-rust);
+    color: white;
+  }
+}

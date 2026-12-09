@@ -1,37 +1,43 @@
 ﻿# Ahmed Atiq - Portfolio Project State
 
-## Current phase
-Phase 0: environment setup and local starter preview.
-Last update: 9 December 2026. Portfolio deadline not specified.
+## Progress
+- Last update: 9 December 2026. Portfolio deadline not specified.
+- Phase 0: all 6 setup steps verified.
+- Phase 1: theme build and desktop visual review passed.
+- Next phase: Phase 2, layout skeleton, after developer confirmation.
 
-## Verified
-- Project folder: C:\Users\hp\OneDrive\Desktop\portfolio
-- Node.js v22.21.0, npm 10.9.4, Git 2.56.1.windows.2.
-- React starter production build succeeded with Vite 8.4.2.
-- Local Vite preview opened at http://127.0.0.1:5173/.
-- Developer confirmed the cream background in the browser.
+## Verified environment
+- Windows 11. Node.js v22.21.0, npm 10.9.4, Git 2.56.1.windows.2.
+- React + JavaScript, Vite 8.4.2 and Tailwind CSS.
+- Project root: C:\Users\hp\OneDrive\Desktop\portfolio
+- Local preview: http://127.0.0.1:5173/
+- First local commit: 9418af6.
+- GitHub origin verified reachable: https://github.com/sheix1ahmed123-dev/portfolio
+- Portfolio code has not yet been pushed or deployed.
 
-## Decisions
-- 2026-12-09: Use React, JavaScript, Vite and Tailwind CSS.
+## Design decisions
 - 2026-12-09: Follow the supplied Full Stack Portfolio PDF.
-- The approved design uses cream, serif headings, rust-orange accents,
-  an arch-shaped portrait, an education list, skill cards and project cards.
-- Use the supplied portrait. ResumeMatch AI is the first real project.
-- Keep portfolio content in one data file so new projects are easy to add.
+- Page cream #F4F0E5, card #FAF7F0, ink #1B1A16, rust #B4462D, divider #E6DFCF.
+- Use locally bundled Lora for headings and Source Sans 3 for body text.
+- Import both Fontsource packages by package name in src/index.css.
+- Primary button is dark and rounded. Secondary button is outlined.
+- 2026-12-09: Developer approved the hero heading after reducing its maximum
+  from 52px to 46px. Responsive minimum remains 32px.
 
-## Files
-- vite.config.js: React and Tailwind plugins.
-- src/index.css: Tailwind entry point.
-- src/App.jsx: starter preview with name, role and education.
-- PROJECT_STATE.md: current checkpoint.
+## Verification
+- Theme production build passed after the font import fix.
+- Developer supplied a desktop screenshot and confirmed both preview buttons work.
+- Developer confirmed the build passed after resizing and the new heading looks right.
+- Mobile layout, keyboard review, contact form and live deployment remain untested.
 
-## Pending
-- Final design theme and portfolio sections.
-- Confirm public contact details before publishing.
-- Confirm email spelling, LinkedIn URL, location and resume download asset.
-- Portfolio GitHub repository, deployment and live contact-form verification.
+## Content and pending details
+- Use the supplied portrait in an arch-shaped frame.
+- ResumeMatch AI is the first project. Keep portfolio content in one data file.
+- Before publishing, confirm contact email spelling, public contact preferences,
+  location, LinkedIn URL and resume download asset.
+- Hosting account and live portfolio URL are pending.
 
 ## Next three actions
-1. Verify the first local commit and clean Git status.
-2. Create or connect the portfolio GitHub repository.
-3. At the Phase 0 boundary, confirm before starting the design theme.
+1. Verify the local theme commit and clean working tree.
+2. After Phase 2 approval, build the navbar, section containers and footer.
+3. Verify section links and the mobile menu before building individual sections.

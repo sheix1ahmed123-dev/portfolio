@@ -1,17 +1,51 @@
-﻿export default function App() {
+export default function App() {
   return (
-    <main className="min-h-screen bg-[#f5f0e6] px-6 py-16 text-[#211e19]">
-      <div className="mx-auto max-w-4xl border-b border-[#dcd4c5] pb-10">
-        <p className="text-xs font-semibold tracking-widest text-[#a63e27] uppercase">
+    <main className="portfolio-container">
+      <header className="py-6">
+        <span className="font-display text-xl font-semibold">Ahmed Atiq</span>
+      </header>
+
+      <section className="border-b border-rule py-12 sm:py-20">
+        <p className="mb-4 text-xs font-bold tracking-widest text-rust uppercase">
           Full Stack Web Developer
         </p>
-        <h1 className="mt-3 font-serif text-4xl sm:text-5xl">
-          Ahmed Atiq
+
+        <h1 className="max-w-[19ch] font-display text-[clamp(2rem,4vw,2.875rem)] leading-[1.12] font-semibold tracking-tight">
+          Hi, I’m Ahmed Atiq. I build web apps from the interface to the database.
         </h1>
-        <p className="mt-4 text-sm text-[#575044]">
-          BS Software Engineering student at International Islamic University Islamabad.
+
+        <p className="mt-5 max-w-[55ch] text-base text-muted sm:text-lg">
+          I’m a Software Engineering student at International Islamic University
+          Islamabad. I work with Python, FastAPI and SQL or NoSQL databases.
         </p>
-      </div>
+
+        <div className="mt-6 flex flex-wrap gap-3">
+          <a className="portfolio-button primary" href="#projects">View projects</a>
+          <a
+            className="portfolio-button secondary"
+            href="https://github.com/sheix1ahmed123-dev"
+          >
+            GitHub profile
+          </a>
+        </div>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading" className="py-10">
+        <h2 id="projects-heading" className="section-heading">Projects</h2>
+        <article className="mt-5 max-w-md rounded-lg border border-rule bg-card p-5">
+          <h3 className="font-display text-xl font-semibold">ResumeMatch AI</h3>
+          <p className="mt-2 text-muted">
+            Compare a PDF resume with a job description to see matched skills,
+            missing skills and an explainable score.
+          </p>
+          <a
+            className="mt-3 inline-block font-semibold text-rust underline underline-offset-4"
+            href="https://resumematch-ai-production-2bf211d4.up.railway.app/"
+          >
+            Live demo
+          </a>
+        </article>
+      </section>
     </main>
   )
 }
