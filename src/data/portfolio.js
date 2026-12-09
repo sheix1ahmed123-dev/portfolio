@@ -1,4 +1,4 @@
-﻿export const education = [
+export const education = [
   {
     years: '2023–2027',
     qualification: 'BS Software Engineering (BSSE)',
@@ -16,3 +16,12 @@
     institution: 'Al Qalam Public School',
   },
 ]
+
+export const skills = {
+  groups: [
+    { title: 'Frontend', items: ['React', 'JavaScript', 'HTML', 'CSS'] },
+    { title: 'Backend', items: ['Python', 'FastAPI', 'Node.js'] },
+    { title: 'Databases', items: ['PostgreSQL', 'MongoDB', 'MySQL'] },
+  ],
+  additional: 'Machine Learning (basic)',
+}

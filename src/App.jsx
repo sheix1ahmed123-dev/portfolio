@@ -1,3 +1,4 @@
+import Skills from './components/Skills'
 import Education from './components/Education'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
@@ -15,10 +16,7 @@ export default function App() {
 
         <Education />
 
-        <section id="skills" tabIndex={-1} aria-labelledby="skills-title" className="page-section">
-          <h2 id="skills-title" className="section-heading">Skills</h2>
-          <p className="mt-4 text-muted">Python, FastAPI, PostgreSQL, MongoDB and MySQL.</p>
-        </section>
+        <Skills />
 
         <section id="projects" tabIndex={-1} aria-labelledby="projects-title" className="page-section">
           <h2 id="projects-title" className="section-heading">Projects</h2>
