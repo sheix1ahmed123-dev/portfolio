@@ -1,4 +1,4 @@
-﻿# Ahmed Atiq - Portfolio Project State
+# Ahmed Atiq - Portfolio Project State
 
 ## Progress
 - Last update: 9 December 2026. Portfolio deadline not specified.
@@ -54,3 +54,20 @@
 1. Verify this checkpoint commit and working tree status.
 2. After Phase 4 confirmation, review src/data/portfolio.js and remaining content.
 3. Verify public assets and resolve the optional resume download before form integration.
+
+## Phase 4 checkpoint - 9 December 2026
+
+- Phase 3 checkpoint: d3e1fb1.
+- Phase 4: profile and portfolio content consolidated in src/data/portfolio.js.
+- Hero, navbar and footer use the shared profile data.
+- Step 4.1 passed: production build succeeded, source assets were found and the project screenshot was present in dist.
+- Decision: skip the optional public CV download.
+- Public contact options: contact form and GitHub only.
+- Contact layout is approved. Message delivery is still pending.
+- No public CV, phone number or email address is required for this release.
+
+### Next three actions
+1. Verify the Phase 4 commit and working tree status.
+2. After Phase 5 confirmation, connect the contact form to Netlify Forms.
+3. Add submission validation, spam protection and clear success/error feedback.
+   Verify actual message receipt on the deployed site.

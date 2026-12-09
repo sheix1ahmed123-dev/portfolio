@@ -1,3 +1,13 @@
+import portrait from '../assets/ahmed-atiq.png'
+
+export const profile = {
+  name: "Ahmed Atiq",
+  role: "Full Stack Web Developer",
+  headline: "Hi, I’m Ahmed Atiq. I build web apps from the interface to the database.",
+  introduction: "I’m a Software Engineering student at International Islamic University Islamabad. I work with Python, FastAPI and SQL or NoSQL databases.",
+  portrait,
+}
+
 export const education = [
   {
     years: '2023–2027',

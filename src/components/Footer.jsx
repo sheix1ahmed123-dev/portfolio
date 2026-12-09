@@ -1,7 +1,8 @@
-﻿export default function Footer() {
+import { profile } from '../data/portfolio'
+export default function Footer() {
   return (
     <footer className="portfolio-container portfolio-footer">
-      © {new Date().getFullYear()} Ahmed Atiq. All rights reserved.
+      © {new Date().getFullYear()} {profile.name}. All rights reserved.
     </footer>
   )
 }

@@ -1,4 +1,5 @@
-﻿import { useRef, useState } from 'react'
+import { profile } from '../data/portfolio'
+import { useRef, useState } from 'react'
 
 const links = [
   ['education', 'Education'],
@@ -29,7 +30,7 @@ export default function Navbar() {
         }}
       >
         <a className="nav-brand" href="#home" onClick={() => setOpen(false)}>
-          Ahmed Atiq
+          {profile.name}
         </a>
         <button
           ref={toggle}
