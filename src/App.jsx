@@ -1,3 +1,4 @@
+import Contact from './components/Contact'
 import Projects from './components/Projects'
 import Skills from './components/Skills'
 import Education from './components/Education'
@@ -21,13 +22,7 @@ export default function App() {
 
         <Projects />
 
-        <section id="contact" tabIndex={-1} aria-labelledby="contact-title" className="page-section">
-          <h2 id="contact-title" className="section-heading">Contact</h2>
-          <a className="mt-4 inline-block text-rust underline underline-offset-4"
-             href="https://github.com/sheix1ahmed123-dev">
-            GitHub profile
-          </a>
-        </section>
+        <Contact />
       </main>
 
       <Footer />

@@ -1,52 +1,56 @@
 ﻿# Ahmed Atiq - Portfolio Project State
 
 ## Progress
-- Last update: 9 December 2026. Deadline not specified.
-- Phase 0: local setup and GitHub connection verified.
-- Phase 1: design theme approved and committed.
-- Phase 2: layout build, desktop links and narrow-window mobile menu verified.
-- Next phase: Phase 3, build the final sections in the approved PDF order.
+- Last update: 9 December 2026. Portfolio deadline not specified.
+- Phases 0, 1 and 2 complete.
+- Phase 3: hero, education, skills, projects and contact layout approved.
+- Next: Phase 4 content and asset review, after developer confirmation.
 
 ## Environment and services
 - Windows 11. Node.js v22.21.0, npm 10.9.4, Git 2.56.1.windows.2.
-- React, JavaScript, Vite 8.4.2, Tailwind CSS.
-- Local root: C:\Users\hp\OneDrive\Desktop\portfolio
+- React, JavaScript, Vite 8.4.2 and Tailwind CSS.
+- Project root: C:\Users\hp\OneDrive\Desktop\portfolio
 - Local preview: http://127.0.0.1:5173/
 - GitHub origin: https://github.com/sheix1ahmed123-dev/portfolio
-- Local checkpoints: 9418af6 (setup), f9f5bb2 (approved theme).
-- Portfolio code has not yet been pushed or deployed. No live portfolio URL yet.
+- Portfolio code has not yet been pushed or deployed.
+- Earlier checkpoints: 9418af6 (setup), f9f5bb2 (theme), bb14635 (layout).
 
-## Design decisions
-- 2026-12-09: Follow the supplied Full Stack Portfolio PDF.
-- Cream #F4F0E5, card #FAF7F0, ink #1B1A16, rust #B4462D, divider #E6DFCF.
-- Locally bundled Lora headings and Source Sans 3 body text.
-- Approved hero heading size: 32px minimum, 46px maximum.
-- 2026-12-09: Use a sticky navbar with Education, Skills, Projects and Contact.
-- Show a collapsible menu at widths up to 700 CSS pixels.
-- Use the supplied WebP portrait in the arch-shaped frame.
+## Decisions
+- Follow the approved cream portfolio PDF.
+- Use locally bundled Lora for headings and Source Sans 3 for body text.
+- Keep the approved hero heading between 32px and 46px.
+- Use the supplied PNG portrait in the arch-shaped frame.
+- List Node.js with Python and FastAPI in Backend skills.
+- Keep editable education, skills, project and contact data in src/data/portfolio.js.
+- 2026-12-09: Public contact options are the contact form and GitHub only.
+  Omit public email, WhatsApp, phone, LinkedIn and location from the Contact section.
+- Connect and verify real form delivery in Phase 5.
 
-## Current implementation
-- src/App.jsx: hero preview, section targets and preliminary content.
-- src/components/Navbar.jsx: desktop navigation and mobile menu.
-- src/components/Footer.jsx: copyright footer.
-- src/index.css: approved palette, typography and button styles.
-- src/layout.css: navigation, section spacing and responsive layout.
+## Implemented
+- Sticky navbar, mobile menu, hero with portrait and footer.
+- Education rows for BSSE, FSc and Matric.
+- Frontend, Backend and Databases skill cards, plus basic Machine Learning.
+- ResumeMatch AI project card with locally hosted dashboard screenshot,
+  GitHub repository link and Railway demo link.
+- Contact layout with labeled Name, Email and Message fields.
+  Send message is disabled while delivery is unconfigured.
 
-## Verified results
-- Step 2.1 layout build: PASS.
-- Developer confirmed desktop Education and Contact navigation.
-- Developer confirmed Menu > Skills in a narrow browser window.
-- Real-device testing and the full keyboard review remain pending.
+## Verified
+- Production build succeeded before writing this checkpoint.
+- Developer approved hero framing and education details.
+- Developer confirmed Node.js is visible in the Backend card.
+- Developer confirmed the project screenshot and both external links.
+- Developer approved the Contact layout.
+- Desktop section links and narrow-window mobile navigation were verified in Phase 2.
 
-## Content and outstanding work
-- ResumeMatch AI is the first portfolio project.
-- Final portrait placement, education rows, skill cards and project screenshot are pending.
-- Consolidate editable portfolio content into one data file.
-- Confirm contact email spelling and public contact preferences before publication.
-- LinkedIn URL, location and resume download asset are pending.
-- Contact form submission, accessibility, Lighthouse, deployment and live checks are pending.
+## Pending or unverified
+- Phase 4: review remaining hardcoded portfolio content and decide on optional resume download.
+- The project card currently uses the earlier ResumeMatch AI dashboard screenshot.
+- Contact delivery, spam protection and a real submission test are pending.
+- Real-device review, keyboard accessibility review, Lighthouse and SEO checks are pending.
+- GitHub push, hosting setup and live portfolio URL are pending.
 
 ## Next three actions
-1. Verify the Phase 2 checkpoint commit and clean Git status.
-2. After Phase 3 confirmation, build the hero with the supplied portrait.
-3. Review the hero screenshot against the PDF before moving to Education.
+1. Verify this checkpoint commit and working tree status.
+2. After Phase 4 confirmation, review src/data/portfolio.js and remaining content.
+3. Verify public assets and resolve the optional resume download before form integration.

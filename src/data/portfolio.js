@@ -39,3 +39,8 @@ export const projects = [
     liveUrl: 'https://resumematch-ai-production-2bf211d4.up.railway.app/',
   },
 ]
+
+export const contact = {
+  introduction: 'Have a project or a job opening? Get in touch.',
+  githubUrl: 'https://github.com/sheix1ahmed123-dev',
+}
