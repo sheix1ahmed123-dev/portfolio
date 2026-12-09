@@ -1,3 +1,4 @@
+import Education from './components/Education'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
@@ -12,12 +13,7 @@ export default function App() {
       <main className="portfolio-container">
         <Hero />
 
-        <section id="education" tabIndex={-1} aria-labelledby="education-title" className="page-section">
-          <h2 id="education-title" className="section-heading">Education</h2>
-          <p className="mt-4 text-muted">
-            BS Software Engineering · International Islamic University Islamabad · 2023–2027 (ongoing)
-          </p>
-        </section>
+        <Education />
 
         <section id="skills" tabIndex={-1} aria-labelledby="skills-title" className="page-section">
           <h2 id="skills-title" className="section-heading">Skills</h2>
