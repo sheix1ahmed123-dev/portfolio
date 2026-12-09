@@ -25,3 +25,17 @@ export const skills = {
   ],
   additional: 'Machine Learning (basic)',
 }
+
+export const projects = [
+  {
+    id: 'resumematch-ai',
+    name: 'ResumeMatch AI',
+    description:
+      'Compare a PDF resume with a job description. The dashboard explains the match score, highlights missing skills and suggests improvements.',
+    technologies: ['Python', 'FastAPI', 'spaCy', 'scikit-learn'],
+    screenshot: '/projects/resumematch-dashboard.png',
+    screenshotAlt: 'ResumeMatch AI dashboard showing the match score, scoring breakdown and detected skills.',
+    githubUrl: 'https://github.com/sheix1ahmed123-dev/resumematch-ai',
+    liveUrl: 'https://resumematch-ai-production-2bf211d4.up.railway.app/',
+  },
+]

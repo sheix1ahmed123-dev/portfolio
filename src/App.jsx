@@ -1,3 +1,4 @@
+import Projects from './components/Projects'
 import Skills from './components/Skills'
 import Education from './components/Education'
 import Hero from './components/Hero'
@@ -18,20 +19,7 @@ export default function App() {
 
         <Skills />
 
-        <section id="projects" tabIndex={-1} aria-labelledby="projects-title" className="page-section">
-          <h2 id="projects-title" className="section-heading">Projects</h2>
-          <article className="mt-5 max-w-md rounded-lg border border-rule bg-card p-5">
-            <h3 className="font-display text-xl font-semibold">ResumeMatch AI</h3>
-            <p className="mt-2 text-muted">
-              Compare a PDF resume with a job description to see matched skills,
-              missing skills and an explainable score.
-            </p>
-            <div className="mt-3 flex gap-4 font-semibold text-rust underline underline-offset-4">
-              <a href="https://github.com/sheix1ahmed123-dev/resumematch-ai">GitHub</a>
-              <a href="https://resumematch-ai-production-2bf211d4.up.railway.app/">Live demo</a>
-            </div>
-          </article>
-        </section>
+        <Projects />
 
         <section id="contact" tabIndex={-1} aria-labelledby="contact-title" className="page-section">
           <h2 id="contact-title" className="section-heading">Contact</h2>
