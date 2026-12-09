@@ -1,51 +1,50 @@
 ﻿# Ahmed Atiq - Portfolio Project State
 
 ## Progress
-- Last updated: 9 December 2026. No fixed deadline.
-- Phases 0-5 completed locally.
-- Phase 6: responsive layout, keyboard checks, SEO, Lighthouse and console review completed locally.
-- Next: Phase 7 deployment, after developer confirmation.
+- Last update: 9 December 2026. No fixed deadline.
+- Phases 0-7 complete after the deployment checkpoint push is verified.
+- Next: Phase 8, final README, update guide and acceptance checklist.
 
-## Environment and services
-- Windows 11, Node.js 22.21.0, npm 10.9.4, Git 2.56.1.windows.2.
-- React, JavaScript, Vite 8.4.2 and Tailwind CSS.
-- Project root: C:\Users\hp\OneDrive\Desktop\portfolio
-- GitHub origin: https://github.com/sheix1ahmed123-dev/portfolio
-- Portfolio code has not yet been pushed or deployed.
-- Selected hosting and contact service: Netlify.
+## Project
+- Local folder: C:\Users\hp\OneDrive\Desktop\portfolio
+- GitHub: https://github.com/sheix1ahmed123-dev/portfolio
+- Live portfolio: https://portfolio-3sft.netlify.app/
+- Stack: React, JavaScript, Vite, Tailwind CSS, Netlify Hosting and Netlify Forms.
+- Local environment: Windows 11, Node.js 22.21.0, npm 10.9.4.
 
-## Decisions
-- Follow the approved PDF with cream, near-black, beige and rust-orange colors.
-- Use locally bundled Lora and Source Sans 3 fonts. Approved hero heading: 32-46px.
-- Use the approved PNG portrait in an arch-shaped frame.
-- Keep editable content in src/data/portfolio.js.
-- Skip public CV download. Public contact options are the form and GitHub only.
-- Use Netlify Forms with a honeypot. Local preview validates without sending.
+## Design and content decisions
+- 2026-12-09: Follow the approved cream portfolio PDF. Use locally bundled
+  Lora headings and Source Sans 3 body text, rust accents and an arch portrait.
+- Developer approved the responsive hero heading with a 46px maximum.
+- Keep profile, education, skills, projects and contact content in src/data/portfolio.js.
+- ResumeMatch AI is the first project. Its card uses the approved earlier dashboard screenshot.
+- Public contact options: contact form and GitHub. Optional public CV skipped.
 
-## Verified features
-- Hero, education, skills, ResumeMatch AI project card and contact layout approved.
-- Project screenshot displayed. GitHub and Railway demo links opened correctly.
-- Built HTML contains the Netlify form definition and matching fields.
-- Local form checks passed for empty fields, invalid email and valid input.
+## Local verification
+- Production build passed.
+- Layout checked at 360x800, 768x1024 and 1366x768 in Chrome.
+- Mobile menu keyboard interaction, focus return and contact form Tab order passed.
+- No red console errors reported on the tested local production preview.
+- Local mobile Lighthouse: Performance 95, Accessibility 100,
+  Best Practices 100, SEO 92.
 
-## Phase 6 verification
-- Chrome simulated sizes checked: 360x800, 768x1024 and 1366x768.
-- Keyboard checks passed for opening the mobile menu, Escape and focus return.
-- Contact form Tab order checked: Name, Email, Message, Send message.
-- Browser title, AA favicon and share portrait verified locally.
-- Local mobile Lighthouse audit at http://127.0.0.1:4173/:
-  Performance 95, Accessibility 100, Best Practices 100, SEO 92.
-- Console check: developer reported no red errors after reload and navigation
-  to Projects and Contact on the local production preview.
+## Phase 7 deployment and live verification
+- GitHub main was connected to Netlify production.
+- netlify.toml sets npm run build, dist and Node.js 22.21.0.
+- Netlify detected the contact form.
+- Developer confirmed a live test submission reached the dashboard and email inbox.
+- Developer confirmed the portfolio, mobile menu, project demo link and contact
+  layout worked on a real phone.
+- Commit eb0d8ac added absolute sharing URLs.
+- Live HTML contained the expected canonical URL, og:url and og:image.
+- Developer opened the public share image and confirmed the portrait displayed.
 
-## Pending
-- GitHub push, Netlify deployment and live site URL.
-- Enable Netlify form detection and verify a submission and inbox receipt.
-- Set absolute sharing URLs using the actual live domain.
-- Verify the live site on a phone and laptop and check the live sharing preview.
-- Final README, update instructions and release checklist.
+## Remaining checks and scope
+- Lighthouse scores above are from the local production build.
+- Rendering of a share card inside a third-party social app has not been tested.
+- Final README, update instructions and release checklist are pending.
 
 ## Next three actions
-1. Verify the Phase 6 local commit and clean working tree.
-2. After Phase 7 confirmation, push main to the existing GitHub repository.
-3. Connect the repository to Netlify and verify the production deployment.
+1. Verify the Phase 7 checkpoint commit on GitHub.
+2. Replace the starter README with portfolio setup and update instructions.
+3. Review the final acceptance checklist and record any remaining untested items.
