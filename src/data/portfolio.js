@@ -43,7 +43,7 @@ export const projects = [
     description:
       'A full-stack restaurant management platform covering customer ordering, QR dine-in, kitchen operations, inventory, finance, CRM and administration.',
     technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL'],
-    screenshot: null,
+    screenshot: '/projects/prime-and-press-dashboard.webp',
     screenshotAlt: 'Prime & Press restaurant management platform.',
     githubUrl: 'https://github.com/sheix1ahmed123-dev/prime-and-press',
     liveUrl: null,
@@ -64,4 +64,5 @@ export const contact = {
   introduction: 'Have a project or a job opening? Get in touch.',
   githubUrl: 'https://github.com/sheix1ahmed123-dev',
 }
+
 
