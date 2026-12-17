@@ -1,27 +1,27 @@
-import portrait from '../assets/ahmed-atiq.png'
+﻿import portrait from '../assets/ahmed-atiq.png'
 
 export const profile = {
   name: "Ahmed Atiq",
   role: "Full Stack Web Developer",
-  headline: "Hi, I’m Ahmed Atiq. I build web apps from the interface to the database.",
-  introduction: "I’m a Software Engineering student at International Islamic University Islamabad. I work with Python, FastAPI and SQL or NoSQL databases.",
+  headline: "Hi, Iâ€™m Ahmed Atiq. I build web apps from the interface to the database.",
+  introduction: "Iâ€™m a Software Engineering student at International Islamic University Islamabad. I work with Python, FastAPI and SQL or NoSQL databases.",
   portrait,
 }
 
 export const education = [
   {
-    years: '2023–2027',
+    years: '2023â€“2027',
     qualification: 'BS Software Engineering (BSSE)',
     institution: 'International Islamic University Islamabad (IIUI)',
     status: 'Ongoing',
   },
   {
-    years: '2021–2022',
+    years: '2021â€“2022',
     qualification: 'FSc',
     institution: 'Aslam Foundation Model College',
   },
   {
-    years: '2019–2020',
+    years: '2019â€“2020',
     qualification: 'Matric',
     institution: 'Al Qalam Public School',
   },
@@ -38,6 +38,16 @@ export const skills = {
 
 export const projects = [
   {
+    id: 'prime-and-press',
+    name: 'Prime & Press',
+    description:
+      'A full-stack restaurant management platform covering customer ordering, QR dine-in, kitchen operations, inventory, finance, CRM and administration.',
+    technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL'],
+    screenshot: null,
+    screenshotAlt: 'Prime & Press restaurant management platform.',
+    githubUrl: 'https://github.com/sheix1ahmed123-dev/prime-and-press',
+    liveUrl: null,
+  },  {
     id: 'resumematch-ai',
     name: 'ResumeMatch AI',
     description:
@@ -54,3 +64,4 @@ export const contact = {
   introduction: 'Have a project or a job opening? Get in touch.',
   githubUrl: 'https://github.com/sheix1ahmed123-dev',
 }
+
