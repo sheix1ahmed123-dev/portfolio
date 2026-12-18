@@ -3,8 +3,8 @@
 export const profile = {
   name: "Ahmed Atiq",
   role: "Full Stack Web Developer",
-  headline: "Hi, Iâ€™m Ahmed Atiq. I build web apps from the interface to the database.",
-  introduction: "Iâ€™m a Software Engineering student at International Islamic University Islamabad. I work with Python, FastAPI and SQL or NoSQL databases.",
+  headline: "Hi, I’m Ahmed Atiq. I build web apps from the interface to the database.",
+  introduction: "I’m a Software Engineering student at International Islamic University Islamabad. I work with Python, FastAPI and SQL or NoSQL databases.",
   portrait,
 }
 
