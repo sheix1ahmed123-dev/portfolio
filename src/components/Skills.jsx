@@ -25,7 +25,6 @@ export default function Skills() {
         ))}
       </div>
 
-      <p className="mt-4 text-sm text-muted">{skills.additional}</p>
     </section>
   )
 }

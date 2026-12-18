@@ -10,18 +10,18 @@ export const profile = {
 
 export const education = [
   {
-    years: '2023â€“2027',
+    years: '2023\u20132027',
     qualification: 'BS Software Engineering (BSSE)',
     institution: 'International Islamic University Islamabad (IIUI)',
     status: 'Ongoing',
   },
   {
-    years: '2021â€“2022',
+    years: '2021\u20132022',
     qualification: 'FSc',
     institution: 'Aslam Foundation Model College',
   },
   {
-    years: '2019â€“2020',
+    years: '2019\u20132020',
     qualification: 'Matric',
     institution: 'Al Qalam Public School',
   },
@@ -32,8 +32,8 @@ export const skills = {
     { title: 'Frontend', items: ['React', 'JavaScript', 'HTML', 'CSS'] },
     { title: 'Backend', items: ['Python', 'FastAPI', 'Node.js'] },
     { title: 'Databases', items: ['PostgreSQL', 'MongoDB', 'MySQL'] },
+    { title: 'Machine Learning', items: ['scikit-learn'] },
   ],
-  additional: 'Machine Learning (basic)',
 }
 
 export const projects = [
